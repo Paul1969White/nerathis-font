@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nerathis — type specimen</title>
+<style>
+  @font-face {
+    font-family: "Nerathis";
+    src: url("fonts/webfonts/Nerathis-Regular.woff2") format("woff2"),
+         url("fonts/ttf/Nerathis-Regular.ttf") format("truetype");
+    font-display: block;
+  }
+  :root { --ink: #e9e2d4; --dim: #8d857a; --ember: #c8642a; --bg: #0d0c0b; --rule: #2a2724; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: Georgia, "Times New Roman", serif; }
+  main { width: 1400px; margin: 0 auto; padding: 72px 80px 64px; }
+  .n { font-family: "Nerathis"; font-kerning: normal; }
+  header { display: grid; grid-template-columns: 1fr auto; align-items: end; border-bottom: 1px solid var(--rule); padding-bottom: 28px; }
+  header h1 { margin: 0; font-size: 132px; font-weight: normal; letter-spacing: 0.22em; line-height: 1.15; }
+  header p { margin: 0 0 18px; color: var(--dim); font-size: 15px; text-align: right; line-height: 1.6; }
+  section { padding: 34px 0 30px; border-bottom: 1px solid var(--rule); }
+  .label { font: 12px/1 Georgia, serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ember); margin: 0 0 22px; }
+  .compare { display: grid; grid-template-columns: 170px 1fr; row-gap: 26px; align-items: center; }
+  .compare .k { color: var(--dim); font-size: 14px; }
+  .compare img { height: 107px; display: block; }
+  .compare .set { font-size: 92px; letter-spacing: 0.33em; line-height: 1; white-space: nowrap; }
+  .chars { font-size: 64px; line-height: 1.5; letter-spacing: 0.06em; word-spacing: 0.2em; }
+  .chars.small { font-size: 40px; line-height: 1.8; letter-spacing: 0.03em; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .alt .k { color: var(--dim); font-size: 14px; margin-bottom: 6px; }
+  .alt .v { font-size: 74px; letter-spacing: 0.12em; line-height: 1.3; }
+  .ss01 { font-feature-settings: "ss01" 1; }
+  .titles p { margin: 0; line-height: 1.32; }
+  .t1 { font-size: 96px; letter-spacing: 0.1em; }
+  .t2 { font-size: 70px; letter-spacing: 0.08em; color: #d9cfbd; }
+  .t3 { font-size: 52px; letter-spacing: 0.08em; color: #bfb4a2; }
+  .text { font-size: 30px; line-height: 1.6; letter-spacing: 0.05em; color: #d6cdbd; max-width: 1180px; }
+  .water p { margin: 0; white-space: nowrap; overflow: hidden; line-height: 1.35; letter-spacing: 0.06em; }
+  .water span { display: inline-block; width: 64px; color: var(--dim); font: 12px Georgia, serif; vertical-align: middle; }
+  footer { display: flex; justify-content: space-between; padding-top: 22px; color: var(--dim); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 class="n">Nerathis</h1>
+    <p>Display typeface · Version 1.000<br>Blacktop Embers Records · SIL Open Font License 1.1</p>
+  </header>
+
+  <section>
+    <div class="label">The original lettering and the font</div>
+    <div class="compare">
+      <div class="k">Cover lettering<br>(After the Ashfall)</div>
+      <img src="reference/nerathis-lettering.webp" alt="NERATHIS lettering from the After the Ashfall cover">
+      <div class="k">Set in Nerathis<br>tracking 0.33em</div>
+      <div class="set n">NERATHIS</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">Capitals</div>
+    <div class="chars n">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ</div>
+  </section>
+
+  <section>
+    <div class="label">Lowercase keys set small capitals</div>
+    <div class="chars n">abcdefghijklmnopqrstuvwxyz</div>
+  </section>
+
+  <section class="two">
+    <div>
+      <div class="label">Figures</div>
+      <div class="chars n">0123456789</div>
+    </div>
+    <div>
+      <div class="label">Punctuation and symbols</div>
+      <div class="chars small n" style="font-size:44px;letter-spacing:0">. , : ; ! ? ' " - – — ( ) [ ]<br>&amp; @ # % / * + = _ £ $ €</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">Accented letters</div>
+    <div class="chars small n">ÀÁÂÃÄÅĀĂĄÆÇĆČĎĐÈÉÊËĒĖĘĚĞÌÍÎÏĪĮİŁÑŃŇ<br>ÒÓÔÕÖŌŐŒØŔŘŚŞŠȘŢŤȚÙÚÛÜŪŮŰŲÝŸŹŻŽÞ<br>àáâãäåāăąæçćčďđèéêëēėęěğìíîïīįłñńňòóô<br>õöōőœøŕřśşšșţťțùúûüūůűųýÿźżžþß</div>
+  </section>
+
+  <section class="two alt">
+    <div>
+      <div class="label">Signature A (default)</div>
+      <div class="v n">ASHFALL · Aa</div>
+    </div>
+    <div>
+      <div class="label">Crossbar A · stylistic set 1 (ss01)</div>
+      <div class="v n ss01">ASHFALL · Aa</div>
+    </div>
+  </section>
+
+  <section class="titles">
+    <div class="label">Release titles</div>
+    <p class="n t1">AFTER THE ASHFALL</p>
+    <p class="n t2">Lanterns in the Void</p>
+    <p class="n t3">Echoes and Empires</p>
+  </section>
+
+  <section>
+    <div class="label">Kerning</div>
+    <p class="n text" style="font-size:54px;margin:0">AVATAR · TOWER · LYNX · PAY · FLY · “WAVE” · T. Y, VALE</p>
+  </section>
+
+  <section>
+    <div class="label">Text</div>
+    <p class="n text">The bell fell silent in the ruined nave, and the ash settled over Kraków, Zürich and Göteborg alike. Nerathis — cinematic dark rock from Blacktop Embers Records — £12 · €14 · $15 (2026).</p>
+  </section>
+
+  <section class="water">
+    <div class="label">Sizes</div>
+    <p class="n" style="font-size:18px"><span>18 px</span>Echoes and Empires — Lanterns in the Void — After the Ashfall</p>
+    <p class="n" style="font-size:28px"><span>28 px</span>Echoes and Empires — Lanterns in the Void</p>
+    <p class="n" style="font-size:44px"><span>44 px</span>Echoes and Empires — Lanterns</p>
+    <p class="n" style="font-size:72px"><span>72 px</span>Echoes and Empires</p>
+  </section>
+
+  <footer>
+    <span>Nerathis 1.000 · OTF · TTF · WOFF2</span>
+    <span>Copyright 2026 Blacktop Embers Records · openfontlicense.org</span>
+  </footer>
+</main>
+</body>
+</html>

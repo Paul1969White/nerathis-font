@@ -1,0 +1,43 @@
+FONTLOG for Nerathis
+====================
+
+This file records changes to the Nerathis font software and the people who made them.
+
+
+Basic font information
+----------------------
+
+Nerathis is a display typeface of Roman capitals and small capitals. It is based on the
+band lettering on the cover of the After the Ashfall EP by Nerathis (Blacktop Embers
+Records). It keeps the traits of that lettering: wide, widely spaced capitals, sharp
+blade serifs, tapering strokes, knots on the stems, a long curved leg on the R, and a
+tall pointed A with no crossbar and a dagger inside it.
+
+The lowercase keys give small capitals, because the original lettering has no
+lowercase. A crossbar A is available as stylistic set 1 (ss01) and as a stylistic
+alternate (salt). The c2sc feature turns capitals into small capitals.
+
+The glyphs are drawn in Python (source/glyphs.py and source/geometry.py). build.py
+writes the UFO source (source/Nerathis.ufo) and compiles the OTF, TTF and WOFF2 with
+fontTools and ufo2ft.
+
+The cover art used as the reference is owned by Blacktop Embers Records.
+
+
+ChangeLog
+---------
+
+19 December 2026 (Blacktop Embers Records) Nerathis Version 1.000
+- First release.
+- 293 glyphs: A-Z, small capitals, figures, punctuation and symbols, accented letters
+  for Western and Central European languages, and a crossbar A alternate.
+- Features: kern, ss01, salt, c2sc.
+- Formats: OTF (CFF), TTF, WOFF2.
+
+
+Acknowledgements
+----------------
+
+N: Blacktop Embers Records
+W: https://openfontlicense.org (licence)
+D: Design and production of version 1.000, from the label's After the Ashfall cover lettering.

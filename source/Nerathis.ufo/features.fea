@@ -1,0 +1,20 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@A_dagger = [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Atilde a aacute abreve acircumflex adieresis agrave amacron aogonek aring atilde];
+@A_crossbar = [A.ss01 Aacute.ss01 Abreve.ss01 Acircumflex.ss01 Adieresis.ss01 Agrave.ss01 Amacron.ss01 Aogonek.ss01 Aring.ss01 Atilde.ss01 a.ss01 aacute.ss01 abreve.ss01 acircumflex.ss01 adieresis.ss01 agrave.ss01 amacron.ss01 aogonek.ss01 aring.ss01 atilde.ss01];
+@UC = [A A.ss01 AE Aacute Aacute.ss01 Abreve Abreve.ss01 Acircumflex Acircumflex.ss01 Adieresis Adieresis.ss01 Agrave Agrave.ss01 Amacron Amacron.ss01 Aogonek Aogonek.ss01 Aring Aring.ss01 Atilde Atilde.ss01 B C Cacute Ccaron Ccedilla D Dcaron E Eacute Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eogonek Eth F G Gbreve H I Iacute Icircumflex Idieresis Igrave Imacron Iogonek J K L Lslash M N Nacute Ncaron Ntilde O OE Oacute Ocircumflex Odieresis Ograve Ohungarumlaut Omacron Oslash Otilde P Q R Racute Rcaron S Sacute Scaron Scedilla Scommaaccent T Tcaron Tcedilla Tcommaaccent Thorn U Uacute Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring V W X Y Yacute Ydieresis Z Zacute Zcaron Zdotaccent];
+@SC = [a a.ss01 ae aacute aacute.ss01 abreve abreve.ss01 acircumflex acircumflex.ss01 adieresis adieresis.ss01 agrave agrave.ss01 amacron amacron.ss01 aogonek aogonek.ss01 aring aring.ss01 atilde atilde.ss01 b c cacute ccaron ccedilla d dcaron e eacute ecaron ecircumflex edieresis edotaccent egrave emacron eogonek eth f g gbreve h i iacute icircumflex idieresis igrave imacron iogonek j k l lslash m n nacute ncaron ntilde o oe oacute ocircumflex odieresis ograve ohungarumlaut omacron oslash otilde p q r racute rcaron s sacute scaron scedilla scommaaccent t tcaron tcedilla tcommaaccent thorn u uacute ucircumflex udieresis ugrave uhungarumlaut umacron uogonek uring v w x y yacute ydieresis z zacute zcaron zdotaccent];
+
+feature ss01 {
+    featureNames { name "Crossbar A"; };
+    sub @A_dagger by @A_crossbar;
+} ss01;
+
+feature salt {
+    sub @A_dagger by @A_crossbar;
+} salt;
+
+feature c2sc {
+    sub @UC by @SC;
+} c2sc;
